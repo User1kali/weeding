@@ -263,8 +263,13 @@ function synth(on){try{
   if(on){if(timer)return;
     if(!ctx){var A=window.AudioContext||window.webkitAudioContext;ctx=new A();master=ctx.createGain();master.gain.value=.9;master.connect(ctx.destination);
       [130.81,196].forEach(function(f){var o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;g.gain.value=.025;o.connect(g);g.connect(master);o.start()})}
-    ctx.resume();var i=2;
-    timer=setInterval(function(){i=Math.max(0,Math.min(5,i+Math.floor(Math.random()*3)-1));var t=ctx.currentTime,o=ctx.createOscillator(),g=ctx.createGain();o.type='triangle';o.frequency.value=S[i];g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.06,t+.03);g.gain.exponentialRampToValueAtTime(.0001,t+1.8);o.connect(g);g.connect(master);o.start(t);o.stop(t+1.9)},1200);
+    ctx.resume();var k=0,nb=ctx.createBuffer(1,ctx.sampleRate*.12,ctx.sampleRate),nd=nb.getChannelData(0);for(var j=0;j<nd.length;j++)nd[j]=Math.random()*2-1;
+    var D=[1,0,0,1,0,0,1,0,1,0,0,1,0,0,1,0],M=[4,-1,4,5,4,-1,3,-1,2,-1,3,2,0,-1,2,-1];
+    timer=setInterval(function(){var t=ctx.currentTime+.02,x=k%16,o,g,f;k++;
+      if(D[x]){o=ctx.createOscillator();g=ctx.createGain();o.frequency.setValueAtTime(110,t);o.frequency.exponentialRampToValueAtTime(55,t+.25);g.gain.setValueAtTime(.35,t);g.gain.exponentialRampToValueAtTime(.001,t+.35);o.connect(g);g.connect(master);o.start(t);o.stop(t+.4)}
+      var n=ctx.createBufferSource();f=ctx.createBiquadFilter();g=ctx.createGain();n.buffer=nb;f.type='highpass';f.frequency.value=6000;g.gain.setValueAtTime(x%8===0?.12:.045,t);g.gain.exponentialRampToValueAtTime(.001,t+.09);n.connect(f);f.connect(g);g.connect(master);n.start(t);
+      if(M[x]>=0){o=ctx.createOscillator();f=ctx.createBiquadFilter();g=ctx.createGain();var l=ctx.createOscillator(),lg=ctx.createGain();o.type='sawtooth';o.frequency.value=S[M[x]]*2;f.type='bandpass';f.frequency.value=1500;f.Q.value=2;l.frequency.value=5.5;lg.gain.value=6;l.connect(lg);lg.connect(o.frequency);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.05,t+.06);g.gain.setValueAtTime(.05,t+.4);g.gain.linearRampToValueAtTime(0,t+.6);o.connect(f);f.connect(g);g.connect(master);o.start(t);l.start(t);o.stop(t+.65);l.stop(t+.65)}
+    },280);
   }else{clearInterval(timer);timer=null;if(ctx)ctx.suspend()}
 }catch(e){}}
 function mplay(){
