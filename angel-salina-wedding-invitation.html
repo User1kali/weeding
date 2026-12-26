@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Angel &amp; Salina — Wedding Invitation</title>
+<meta name="claude:search" content="A royal Nepali wedding invitation for Angel and Salina, held 18–19 January 2027 in Morang, Nepal. Guests open a maroon and gold book, pull a tassel to unroll the save-the-date scroll, watch a live countdown in Nepal time, add the wedding to a calendar and swipe through the ceremony and reception details. Styled like a digital wedding card.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#641426;--burg:#801F35;--gold:#C8A45D;--champ:#E8D4A6;--blush:#F4DDE0;--ivory:#FFF9F0;--paper:#FFF9F0;--ink:#641426;--soft:#801F35;--marigold:#F2A81D;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#2a0b14;--ink:#F4DDE0;--soft:#E8D4A6}}
+:root[data-theme="dark"]{--paper:#2a0b14;--ink:#F4DDE0;--soft:#E8D4A6}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.15rem/1.65 'Cormorant Garamond','Noto Serif Devanagari',Georgia,serif;text-align:center}
+body.locked{overflow:hidden}
+.dv{font-family:'Noto Serif Devanagari','Cormorant Garamond',serif}
+h1,h2,h3,p{margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--marigold);outline-offset:3px}
+.garland{height:26px;background:radial-gradient(circle,#F7C04A 0 4px,var(--marigold) 5px 8px,#D9780F 9px 10px,transparent 11px) 0 0/21px 26px repeat-x;position:relative}
+.garland::before{content:"";position:absolute;left:0;right:0;top:12px;height:2px;background:var(--gold);z-index:-1}
+.rule{display:flex;align-items:center;gap:.8rem;justify-content:center;color:var(--gold);margin:1.4rem auto;max-width:320px}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.rule::after{transform:scaleX(-1)}
+.scr{padding:4.5rem 1.25rem;position:relative}
+.eyebrow{font-size:.95rem;letter-spacing:.08em;color:var(--soft)}
+/* intro book */
+.intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 38%,#801F35,#3a0a15 72%);transition:opacity .7s;overflow:hidden}
+.intro.fade{opacity:0;pointer-events:none}.intro.gone{display:none}
+.intro .garland{position:absolute;top:env(safe-area-inset-top,0px);left:0;right:0;margin-top:10px}
+.bookbtn{all:unset;cursor:pointer;display:block;width:min(74vw,310px);aspect-ratio:7/10;position:relative;perspective:1500px;-webkit-tap-highlight-color:transparent}
+.bookbtn:focus-visible{outline:3px solid var(--marigold);outline-offset:10px}
+.pg{position:absolute;inset:0;background:var(--ivory);border-radius:4px 10px 10px 4px;display:grid;place-items:center;color:var(--maroon);font-size:1.6rem;box-shadow:0 0 60px rgba(200,164,93,.35)}
+.cover{position:absolute;inset:0;transform-origin:left center;transform-style:preserve-3d;transition:transform 1.15s cubic-bezier(.45,0,.2,1)}
+.open .cover{transform:rotateY(-168deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px 10px 10px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem}
+.front{background:linear-gradient(135deg,#801F35,#641426 58%,#45101c);box-shadow:0 0 50px rgba(200,164,93,.4),0 24px 40px rgba(0,0,0,.45);color:var(--champ)}
+.front::before{content:"";position:absolute;inset:12px;border:1px solid var(--gold);box-shadow:inset 0 0 0 5px #641426,inset 0 0 0 6px var(--gold);border-radius:3px}
+.back{transform:rotateY(180deg);background:#45101c}
+.front svg{width:46%;filter:drop-shadow(0 0 8px rgba(232,212,166,.5))}
+.front .t{font-size:1.5rem;color:var(--champ);position:relative}
+.hint{position:absolute;bottom:calc(8vh + env(safe-area-inset-bottom,0px));left:0;right:0;color:var(--champ);font-size:1.05rem;font-style:italic;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.45}}
+/* invitation */
+.arch{position:relative;width:min(88vw,400px);margin:2.5rem auto 2rem;padding:5.5rem 1.2rem 2.5rem;border:3px double var(--gold);border-radius:200px 200px 6px 6px;background:linear-gradient(var(--paper),var(--paper)) padding-box}
+.arch::before{content:"";position:absolute;inset:-18px;border:12px dotted var(--marigold);border-radius:218px 218px 14px 14px;pointer-events:none;border-bottom:none}
+.arch::after{content:"";position:absolute;inset:-34px;border:9px dotted #E6A6B4;border-radius:234px 234px 18px 18px;border-bottom:none;pointer-events:none;opacity:.8}
+.names{font-size:clamp(2.6rem,12vw,3.8rem);font-weight:600;letter-spacing:.12em;line-height:1.05}
+.amp{font-style:italic;color:var(--gold);font-size:2rem;margin:.2rem 0}
+.sub{font-size:1.5rem;color:var(--maroon)}.sub,.shubh{color:var(--soft)}
+.shubh{font-size:1.5rem}
+.par{margin:1.4rem auto;max-width:22rem}.par b{display:block;font-weight:600;font-size:1.05rem}.par small{font-size:.95rem;color:var(--soft);font-style:italic}
+.words{max-width:30rem;margin:0 auto;font-style:italic;font-size:1.3rem}
+/* scroll */
+.sc{width:min(86vw,360px);margin:2rem auto 0;--p:0}
+.roller{height:26px;border-radius:13px;background:linear-gradient(#b8924a,var(--gold) 40%,#8c6b2c);box-shadow:0 8px 14px rgba(0,0,0,.28);position:relative;z-index:2}
+.roller::before,.roller::after{content:"";position:absolute;top:-4px;bottom:-4px;width:12px;border-radius:5px;background:var(--maroon);border:1px solid var(--gold)}
+.roller::before{left:-8px}.roller::after{right:-8px}
+.sheet{height:calc(var(--p) * 340px);overflow:hidden;margin:0 14px;background:linear-gradient(90deg,#efe0bf,#FFF9F0 12%,#FFF9F0 88%,#efe0bf);border-left:4px solid var(--maroon);border-right:4px solid var(--maroon);box-shadow:inset 0 0 0 1px var(--gold),0 10px 18px rgba(0,0,0,.2);color:#641426}
+.sc.spring .sheet{transition:height .9s cubic-bezier(.34,1.45,.5,1)}
+.sheet>div{padding:1.4rem 1rem;min-height:340px;opacity:clamp(0,calc((var(--p) - .3) * 1.8),1)}
+.sheet .big{font-size:2rem;font-weight:600;letter-spacing:.08em;line-height:1.2}
+.sheet .dv{color:#801F35}
+.tas{all:unset;cursor:grab;display:block;margin:0 auto;width:64px;padding:0 12px 6px;text-align:center;touch-action:none;position:relative;z-index:1;-webkit-tap-highlight-color:transparent}
+.tas:focus-visible{outline:3px solid var(--marigold);outline-offset:2px}
+.tas:active{cursor:grabbing}
+.tas svg{display:block;width:40px;margin:0 auto}
+.pull{margin-top:.5rem;color:var(--soft);font-style:italic}
+/* countdown */
+.cd{background:radial-gradient(ellipse at 50% 0,#801F35,#641426 70%);color:var(--champ)}
+.cd h2,.fest h2,.dress h2{font-size:clamp(2rem,8vw,2.8rem);font-weight:600}
+.units{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;max-width:460px;margin:2rem auto}
+.u{border:1px solid var(--gold);border-radius:10px;padding:.9rem .2rem .6rem;background:rgba(0,0,0,.18);box-shadow:inset 0 0 0 3px rgba(100,20,38,.9),inset 0 0 0 4px rgba(200,164,93,.5)}
+.u b{display:block;font-size:clamp(1.9rem,9vw,2.8rem);font-weight:600;line-height:1;font-variant-numeric:tabular-nums;color:#fff3d4}
+.u b.tk{animation:tk .35s}@keyframes tk{from{transform:translateY(-6px);opacity:.3}}
+.u span{font-size:.95rem;color:var(--champ)}
+.done-msg{display:none;max-width:30rem;margin:2rem auto;font-size:1.4rem}
+.btn{display:inline-block;cursor:pointer;border:1px solid var(--gold);background:linear-gradient(#d9b873,var(--gold));color:#3b0a16;padding:.75rem 1.8rem;border-radius:999px;font-weight:600;font-size:1.1rem;text-decoration:none}
+.btn:hover{filter:brightness(1.06)}
+.calnote{margin-top:.8rem;font-size:.95rem;color:var(--champ);min-height:1.5em}
+/* festivities */
+.fest .track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1.5rem 7vw 1rem;margin:0 -1.25rem;scrollbar-width:none}
+.fest .track::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(84vw,380px);scroll-snap-align:center;border:1px solid var(--gold);border-radius:14px;overflow:hidden;background:var(--paper);box-shadow:0 12px 28px rgba(100,20,38,.18),inset 0 0 0 4px var(--paper),inset 0 0 0 5px var(--gold)}
+.card svg{display:block;width:100%;background:linear-gradient(#F4DDE0,#FFF9F0)}
+.card .in{padding:1.2rem 1.2rem 1.6rem}
+.card h3{font-size:1.7rem;font-weight:600}
+.card .when{font-size:1.2rem;margin:.4rem 0}
+.card .ven{font-size:1.1rem;color:var(--soft)}
+.card a{color:var(--soft);font-size:1rem}
+.nav{display:flex;align-items:center;justify-content:center;gap:1rem}
+.nav button{width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);background:transparent;cursor:pointer;font-size:1.3rem;color:var(--ink)}
+.dots{display:flex;gap:.5rem}.dots i{width:9px;height:9px;border-radius:50%;background:var(--gold);opacity:.35}.dots i.on{opacity:1}
+/* dress */
+.dress{background:linear-gradient(var(--blush),var(--paper))}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .dress{background:#33101b}}
+:root[data-theme="dark"] .dress{background:#33101b}
+.dgrid{display:grid;gap:1rem;max-width:760px;margin:2rem auto 0;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.dbox{padding:1.4rem 1rem;border-radius:10px;background:var(--paper)}
+.dbox.ok{border:2px solid var(--gold)}
+.dbox.sug{border:2px dashed var(--soft)}
+.tag{display:inline-block;font-size:.9rem;padding:.1rem .7rem;border-radius:999px;margin-bottom:.5rem}
+.ok .tag{background:var(--gold);color:#3b0a16}.sug .tag{border:1px solid var(--soft);color:var(--soft)}
+.sw{display:flex;gap:.5rem;justify-content:center;margin-top:.8rem;flex-wrap:wrap}
+.sw i{width:34px;height:34px;border-radius:50%;border:2px solid var(--gold)}
+.fine{font-size:.95rem;color:var(--soft);margin-top:.6rem}
+footer{padding:3rem 1.25rem 4rem;background:var(--maroon);color:var(--champ)}
+footer .names{font-size:2rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.open .cover{transform:none}.open .cover{opacity:0}}
+</style>
+</head>
+<body class="locked">
+
+<div class="intro" id="intro">
+  <div class="garland" aria-hidden="true"></div>
+  <button class="bookbtn" id="book" aria-label="Open the wedding invitation">
+    <div class="pg dv" aria-hidden="true">॥ शुभ विवाह ॥</div>
+    <div class="cover">
+      <div class="face front">
+        <svg viewBox="0 0 100 100" fill="none" stroke="#E8D4A6" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+          <path d="M38 27 50 8l12 19z"/><circle cx="50" cy="8" r="1.8" fill="#E8D4A6"/>
+          <path d="M34 28Q50 20 66 28Q71 48 58 57Q50 61 42 57Q29 48 34 28Z"/>
+          <ellipse cx="22" cy="44" rx="12" ry="18"/><ellipse cx="78" cy="44" rx="12" ry="18"/>
+          <circle cx="43" cy="38" r="1.7" fill="#E8D4A6"/><circle cx="57" cy="38" r="1.7" fill="#E8D4A6"/>
+          <circle cx="50" cy="31" r="1.4" fill="#F2A81D" stroke="none"/>
+          <path d="M50 42Q51 66 41 76Q35 83 43 85"/><path d="M57 58Q66 66 61 74"/>
+          <path d="M26 92Q50 78 74 92"/>
+        </svg>
+        <div class="t dv">॥ शुभ विवाह ॥</div>
+      </div>
+      <div class="face back"></div>
+    </div>
+  </button>
+  <p class="hint">Tap the book to open</p>
+</div>
+
+<main>
+<!-- Screen 2 -->
+<section class="scr" id="invite" aria-labelledby="names">
+  <div class="garland" style="position:absolute;top:0;left:0;right:0" aria-hidden="true"></div>
+  <p class="shubh dv">॥ शुभ विवाह ॥</p>
+  <div class="arch">
+    <h1 class="names" id="names">ANGEL<div class="amp">&amp;</div>SALINA</h1>
+  </div>
+  <div class="par"><small>Groom, son of</small><b>Mr. Narayan Prasad Khatiwada</b><b>&amp; Mrs. Yasodha Khatiwada</b></div>
+  <div class="rule" aria-hidden="true">❀ ✦ ❀</div>
+  <div class="par"><small>Bride, daughter of</small><b>Mr. Umesh Dahal</b><b>&amp; Mrs. Puspa Dahal</b></div>
+  <p class="words">With the blessings of our beloved parents and families, we joyfully request the pleasure of your company at the celebration of our wedding.</p>
+  <div class="rule" aria-hidden="true">✦</div>
+</section>
+
+<!-- Screen 3 -->
+<section class="scr" id="date" aria-labelledby="sdt" style="padding-top:1rem">
+  <h2 id="sdt" style="font-size:2.2rem;letter-spacing:.14em;font-weight:600">SAVE THE DATE</h2>
+  <div class="sc" id="sc">
+    <div class="roller"></div>
+    <div class="sheet" id="sheet" aria-live="polite"><div>
+      <div class="big">18 JANUARY 2027</div><div style="letter-spacing:.2em">MONDAY</div>
+      <div class="rule" style="color:#C8A45D">❀</div>
+      <div class="dv" style="font-size:1.5rem">४ माघ २०८३</div><div class="dv">सोमबार</div>
+      <div class="rule" style="color:#C8A45D">❀</div>
+      <div style="font-weight:600;font-size:1.25rem">Wedding Ceremony &amp; Pheras</div><div style="font-size:1.3rem">9:00 AM</div>
+      <div style="margin-top:.6rem">Rangeli 8, Darbesha, Morang</div>
+    </div></div>
+    <div class="roller"></div>
+    <button class="tas" id="tas" aria-label="Pull the golden tassel to reveal the date. Press Enter to reveal." aria-expanded="false">
+      <svg viewBox="0 0 40 90" aria-hidden="true"><line x1="20" y1="0" x2="20" y2="30" stroke="#C8A45D" stroke-width="2"/><circle cx="20" cy="33" r="6" fill="#C8A45D"/><path d="M12 40h16l5 44H7z" fill="#C8A45D"/><path d="M14 44l-2 38M20 44v40M26 44l2 38" stroke="#8c6b2c" stroke-width="1"/><rect x="11" y="38" width="18" height="5" rx="2" fill="#641426"/></svg>
+    </button>
+  </div>
+  <p class="pull" id="pull">Pull the golden tassel to reveal</p>
+</section>
+
+<!-- Screen 4 -->
+<section class="scr cd" id="count" aria-labelledby="cdh">
+  <h2 id="cdh">Counting Down to Forever</h2>
+  <div class="units" id="units" role="timer" aria-label="Time until the wedding">
+    <div class="u"><b id="d">00</b><span>Days</span></div>
+    <div class="u"><b id="h">00</b><span>Hours</span></div>
+    <div class="u"><b id="m">00</b><span>Minutes</span></div>
+    <div class="u"><b id="s">00</b><span>Seconds</span></div>
+  </div>
+  <p class="done-msg" id="done"></p>
+  <button class="btn" id="cal">Add Wedding to Calendar</button>
+  <p class="calnote" id="calnote" role="status"></p>
+</section>
+
+<!-- Screen 5 -->
+<section class="scr fest" id="fest" aria-labelledby="fh">
+  <h2 id="fh">Wedding Festivities</h2>
+  <p style="font-style:italic">Two beautiful celebrations, one lifetime of happiness.</p>
+  <div class="track" id="track" tabindex="0" aria-label="Wedding events, swipe sideways">
+    <article class="card">
+      <svg viewBox="0 0 320 190" role="img" aria-label="Illustration of a floral wedding mandap">
+        <rect y="150" width="320" height="40" fill="#E8D4A6"/>
+        <path d="M60 60 160 18 260 60z" fill="#801F35" stroke="#C8A45D" stroke-width="3"/>
+        <path d="M60 60q10 14 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0" fill="none" stroke="#C8A45D" stroke-width="3"/>
+        <g stroke="#C8A45D" stroke-width="7"><path d="M72 66V152M248 66V152M112 66V152M208 66V152" stroke="#641426"/></g>
+        <g fill="#F2A81D"><circle cx="72" cy="86" r="6"/><circle cx="72" cy="112" r="6"/><circle cx="248" cy="86" r="6"/><circle cx="248" cy="112" r="6"/><circle cx="112" cy="98" r="5"/><circle cx="208" cy="98" r="5"/></g>
+        <path d="M72 70Q92 108 112 70M208 70Q228 108 248 70" fill="none" stroke="#F2A81D" stroke-width="5" stroke-dasharray="1 7" stroke-linecap="round"/>
+        <rect x="132" y="128" width="56" height="24" rx="3" fill="#C8A45D"/>
+        <path d="M160 126q-10-14 0-26 10 12 0 26z" fill="#F2A81D"/><path d="M160 126q-4-8 0-14 4 6 0 14z" fill="#FFF9F0"/>
+        <circle cx="160" cy="34" r="5" fill="#C8A45D"/>
+      </svg>
+      <div class="in">
+        <h3>Wedding Ceremony</h3>
+        <p class="when">18 January 2027 · Monday<br><span class="dv" style="font-size:1rem">Magh 4, 2083 BS</span><br><b>9:00 AM</b></p>
+        <p class="ven">Rangeli 8, Darbesha, Morang, Nepal.</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Rangeli%208%20Darbesha%20Morang%20Nepal" target="_blank" rel="noopener">View on map</a>
+      </div>
+    </article>
+    <article class="card">
+      <svg viewBox="0 0 320 190" role="img" aria-label="Illustration of a reception hall with lanterns and an arch">
+        <rect y="150" width="320" height="40" fill="#E8D4A6"/>
+        <path d="M90 150V80a70 70 0 0 1 140 0v70" fill="#801F35" stroke="#C8A45D" stroke-width="4"/>
+        <path d="M110 150V84a50 50 0 0 1 100 0v66z" fill="#FFF9F0" stroke="#C8A45D" stroke-width="2"/>
+        <g stroke="#C8A45D" stroke-width="2"><path d="M40 0v34M280 0v34M130 0v20M190 0v20"/></g>
+        <g fill="#F2A81D" stroke="#C8A45D"><ellipse cx="40" cy="46" rx="11" ry="14"/><ellipse cx="280" cy="46" rx="11" ry="14"/><ellipse cx="130" cy="32" rx="9" ry="12"/><ellipse cx="190" cy="32" rx="9" ry="12"/></g>
+        <path d="M96 84a64 64 0 0 1 128 0" fill="none" stroke="#F2A81D" stroke-width="6" stroke-dasharray="1 8" stroke-linecap="round"/>
+        <rect x="132" y="116" width="56" height="34" rx="3" fill="#641426"/><rect x="132" y="116" width="56" height="6" fill="#C8A45D"/>
+        <g fill="#F2A81D"><path d="M146 112q-4-8 0-14 4 6 0 14zM160 112q-4-8 0-14 4 6 0 14zM174 112q-4-8 0-14 4 6 0 14z"/></g>
+      </svg>
+      <div class="in">
+        <h3>Grand Reception</h3>
+        <p class="when">19 January 2027 · Tuesday<br><span class="dv" style="font-size:1rem">Magh 5, 2083 BS</span><br><b>11:00 AM</b></p>
+        <p class="ven">Hariyali Party Palace,<br>Pathari-Shanischare-01, Morang, Nepal.</p>
+        <p class="ven" style="font-size:1rem">Exact location: MH68+95W, Mahendra Hwy, Pathari Shanishchare, Koshi Province 56600</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=MH68%2B95W%2C%20Mahendra%20Hwy%2C%20Pathari%20Shanishchare%2C%20Koshi%20Province%2056600" target="_blank" rel="noopener">View on map</a>
+      </div>
+    </article>
+  </div>
+  <div class="nav"><button id="prev" aria-label="Previous event">‹</button><div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i></div><button id="next" aria-label="Next event">›</button></div>
+</section>
+
+<!-- Dress code -->
+<section class="scr dress" id="dress" aria-labelledby="dh">
+  <h2 id="dh">Dress Code</h2>
+  <div class="dgrid" id="dgrid"></div>
+</section>
+</main>
+
+<footer>
+  <div class="garland" aria-hidden="true" style="margin-bottom:1.5rem"></div>
+  <p class="dv">॥ शुभ विवाह ॥</p>
+  <p class="names">ANGEL &amp; SALINA</p>
+  <p style="font-style:italic">With love, the Khatiwada and Dahal families</p>
+</footer>
+
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var $=function(s){return document.querySelector(s)};
+
+/* ---- Screen 1: opening ---- */
+var intro=$('#intro'),book=$('#book'),opened=false;
+function chime(){try{var A=window.AudioContext||window.webkitAudioContext;if(!A)return;var c=new A(),t=c.currentTime;[523.25,659.25,783.99].forEach(function(f,i){var o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t+i*.12);g.gain.linearRampToValueAtTime(.07,t+i*.12+.03);g.gain.exponentialRampToValueAtTime(.0001,t+i*.12+1.2);o.connect(g);g.connect(c.destination);o.start(t+i*.12);o.stop(t+i*.12+1.3)})}catch(e){}}
+function openBook(){
+  if(opened)return;opened=true;chime();intro.classList.add('open');book.setAttribute('aria-expanded','true');
+  setTimeout(function(){intro.classList.add('fade');document.body.classList.remove('locked');window.scrollTo(0,0);$('#names').focus&&0},reduce?150:1000);
+  setTimeout(function(){intro.classList.add('gone')},reduce?500:1800);
+}
+book.addEventListener('click',openBook);
+
+/* ---- Screen 3: scroll & tassel ---- */
+var sc=$('#sc'),tas=$('#tas'),MAX=190,p=0,drag=false,y0=0,moved=0,shown=false;
+function setP(v){p=Math.max(0,Math.min(1,v));sc.style.setProperty('--p',p)}
+function reveal(on){sc.classList.add('spring');shown=on;setP(on?1:0);tas.setAttribute('aria-expanded',on);$('#pull').textContent=on?'Tap the tassel to roll the scroll back':'Pull the golden tassel to reveal'}
+if(reduce){sc.classList.remove('spring')}
+tas.addEventListener('pointerdown',function(e){drag=true;moved=0;sc.classList.remove('spring');y0=e.clientY-p*MAX;try{tas.setPointerCapture(e.pointerId)}catch(x){}});
+tas.addEventListener('pointermove',function(e){if(!drag)return;var v=(e.clientY-y0)/MAX;moved=Math.max(moved,Math.abs(e.clientY-y0-p*MAX+p*MAX));setP(v)});
+function end(e){if(!drag)return;drag=false;var tap=Math.abs(e.clientY-(y0+(shown?MAX:0)))<6&&Math.abs(p-(shown?1:0))<.04;
+  if(tap)reveal(!shown);else reveal(p>.5)}
+tas.addEventListener('pointerup',end);
+tas.addEventListener('pointercancel',function(){drag=false;reveal(shown)});
+tas.addEventListener('click',function(e){if(e.detail===0)reveal(!shown)});
+
+/* ---- Screen 4: countdown (Nepal time, UTC+5:45) ---- */
+var T=Date.UTC(2027,0,18,3,15,0); // 18 Jan 2027, 09:00 Asia/Kathmandu
+var ids=['d','h','m','s'],prev={};
+function pad(n){return n<10?'0'+n:''+n}
+function tick(){
+  var diff=T-Date.now();
+  if(diff<=0){
+    $('#units').style.display='none';var dn=$('#done');dn.style.display='block';
+    dn.textContent=(Date.now()<T+864e5)?'The celebration has begun. Thank you for sharing this beautiful day with us!':'Angel and Salina are married. Thank you for being part of their story.';return}
+  var sec=Math.floor(diff/1000),v={d:Math.floor(sec/86400),h:Math.floor(sec%86400/3600),m:Math.floor(sec%3600/60),s:sec%60};
+  ids.forEach(function(k){var t=k==='d'?String(v[k]):pad(v[k]);if(k==='d'&&v.d<10)t=pad(v.d);var el=$('#'+k);if(prev[k]!==t){el.textContent=t;if(prev[k]!==undefined&&!reduce){el.classList.remove('tk');void el.offsetWidth;el.classList.add('tk')}prev[k]=t}});
+}
+tick();setInterval(tick,1000);
+
+/* ---- Calendar ---- */
+var EV={title:'Angel & Salina Wedding Ceremony and Pheras',venue:'Rangeli 8, Darbesha, Morang, Nepal',desc:'Wedding ceremony and pheras of Angel and Salina at 9:00 AM. Grand Reception follows on Tuesday 19 January 2027 at 11:00 AM at Hariyali Party Palace, Pathari-Shanischare-01, Morang.',start:'20270118T090000',end:'20270118T120000'};
+function esc(s){return s.replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n')}
+function fold(l){var o=[];while(l.length>73){o.push(l.slice(0,73));l=' '+l.slice(73)}o.push(l);return o.join('\r\n')}
+function ics(){var n=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
+  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Angel and Salina Wedding//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH',
+  'BEGIN:VTIMEZONE','TZID:Asia/Kathmandu','BEGIN:STANDARD','DTSTART:19860101T000000','TZOFFSETFROM:+0545','TZOFFSETTO:+0545','TZNAME:+0545','END:STANDARD','END:VTIMEZONE',
+  'BEGIN:VEVENT','UID:angel-salina-wedding-20270118@invitation','DTSTAMP:'+n,'DTSTART;TZID=Asia/Kathmandu:'+EV.start,'DTEND;TZID=Asia/Kathmandu:'+EV.end,
+  'SUMMARY:'+esc(EV.title),'LOCATION:'+esc(EV.venue),'DESCRIPTION:'+esc(EV.desc),'END:VEVENT','END:VCALENDAR'].map(fold).join('\r\n')+'\r\n'}
+var note=$('#calnote');
+$('#cal').addEventListener('click',async function(){
+  var dl=null;try{dl=window.claude&&await window.claude.use('downloads')}catch(e){}
+  if(dl){try{await dl.save({filename:'Angel-Salina-Wedding.ics',data:ics()});note.textContent='Calendar file ready. Open it to add the wedding.';return}
+    catch(e){if(e&&e.code==='declined'){note.textContent='Download cancelled.';return}}}
+  try{var blob=new Blob([ics()],{type:'text/calendar;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Angel-Salina-Wedding.ics';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},4000);note.textContent='Calendar file downloaded. Open it to add the wedding.';return}catch(e){}
+  var g='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(EV.title)+'&dates='+EV.start+'/'+EV.end+'&ctz=Asia/Kathmandu&location='+encodeURIComponent(EV.venue)+'&details='+encodeURIComponent(EV.desc);
+  window.open(g,'_blank','noopener');note.textContent='Opened Google Calendar with Nepal time (Asia/Kathmandu).';
+});
+
+/* ---- Screen 5: carousel ---- */
+var tr=$('#track'),dots=document.querySelectorAll('#dots i');
+function idx(){var c=tr.children[0];return Math.round(tr.scrollLeft/(c.offsetWidth+16))}
+function go(i){var c=tr.children[Math.max(0,Math.min(1,i))];tr.scrollTo({left:c.offsetLeft-(tr.clientWidth-c.offsetWidth)/2,behavior:reduce?'auto':'smooth'})}
+tr.addEventListener('scroll',function(){var i=idx();dots.forEach(function(d,k){d.classList.toggle('on',k===i)})},{passive:true});
+$('#prev').onclick=function(){go(idx()-1)};$('#next').onclick=function(){go(idx()+1)};
+tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(idx()+1);if(e.key==='ArrowLeft')go(idx()-1)});
+
+/* ---- Dress code (configure here) ----
+   Set confirmed:true, label:'…' and swatches:['#hex',…] once the families decide. */
+var DRESS=[
+  {event:'Wedding Ceremony',confirmed:false,label:null,swatches:[]},
+  {event:'Grand Reception',confirmed:false,label:null,swatches:[]}
+];
+var SUGGESTED='Festive Traditional Attire';
+var grid=$('#dgrid');
+DRESS.forEach(function(d){
+  var b=document.createElement('div');b.className='dbox '+(d.confirmed?'ok':'sug');
+  var t=document.createElement('span');t.className='tag';t.textContent=d.confirmed?'Confirmed dress code':'Suggestion only';
+  var h=document.createElement('h3');h.textContent=d.event;h.style.fontSize='1.5rem';
+  var l=document.createElement('p');l.style.fontSize='1.2rem';l.textContent=d.confirmed?d.label:SUGGESTED;
+  b.append(t,h,l);
+  if(d.swatches&&d.swatches.length){var s=document.createElement('div');s.className='sw';d.swatches.forEach(function(c){var i=document.createElement('i');i.style.background=c;i.title=c;s.append(i)});b.append(s)}
+  else{var f=document.createElement('p');f.className='fine';f.textContent=d.confirmed?'':'The families haven’t confirmed a dress code or colours yet.';b.append(f)}
+  grid.append(b)});
+})();
+</script>
+</body>
+</html>
